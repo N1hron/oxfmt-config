@@ -23,7 +23,7 @@ export const config: OxfmtConfig = {
   trailingComma: "all",
   useTabs: false,
   vueIndentScriptAndStyle: true,
-  ignorePatterns: [],
+  ignorePatterns: ["**/node_modules", "**/dist"],
   overrides: [],
 
   svelte: {
