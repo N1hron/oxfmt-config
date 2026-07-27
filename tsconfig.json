@@ -1,0 +1,7 @@
+{
+  "extends": ["@n1hron/tsconfig/node", "@n1hron/tsconfig/build"],
+
+  "compilerOptions": {
+    // "types": ["node", "tsdown"]
+  }
+}

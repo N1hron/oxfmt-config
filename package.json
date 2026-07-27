@@ -1,0 +1,35 @@
+{
+  "name": "@n1hron/oxfmt-config",
+  "version": "1.0.0",
+  "description": "Personal opinionated oxfmt config",
+  "license": "MIT",
+  "author": "N1hron",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/N1hron/oxfmt-config.git"
+  },
+  "files": [
+    "./dist"
+  ],
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsdown",
+    "prepack": "npm run build",
+    "publish": "npm publish --access public"
+  },
+  "devDependencies": {
+    "@n1hron/tsconfig": "^2.0.0",
+    "@types/node": "^26.1.1",
+    "tsdown": "^0.22.14",
+    "typescript": "^7.0.2"
+  },
+  "peerDependencies": {
+    "oxfmt": "^0"
+  }
+}
