@@ -3,7 +3,10 @@
   "version": "1.1.0",
   "description": "Personal opinionated oxfmt config",
   "license": "MIT",
-  "author": "N1hron",
+  "author": {
+    "name": "N1hron",
+    "email": "n1hron@yandex.com"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/N1hron/oxfmt-config.git"
